@@ -176,7 +176,7 @@ Same idea using **PhoenixSuit**:
 The firmware images and the PhoenixCard tool are **not stored in git** (too large) — they are
 attached as **assets on the [Releases page](../../releases)**.
 
-> 📦 **[➡️ Go to Releases](../../releases)** *(placeholder — update to your repo's Releases URL)*
+> 📦 **[➡️ Go to Releases](https://github.com/Subbok/carpuride-w904-firmware/releases)**
 
 | Asset | What it is |
 |---|---|
