@@ -1,0 +1,10 @@
+# Large binaries — distributed via GitHub Releases, never committed to git history
+release-assets/
+*.img
+*.zip
+PhoenixCard_v4.2.7/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*~

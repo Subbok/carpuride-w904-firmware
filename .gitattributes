@@ -1,0 +1,12 @@
+# Normalize line endings for text; let git detect text vs binary
+* text=auto
+
+# Firmware images and tool archives are binary (never line-ending normalized or diffed)
+*.img binary
+*.zip binary
+
+# Image assets are binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
